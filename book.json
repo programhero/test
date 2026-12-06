@@ -1,0 +1,10 @@
+{
+  "title": "算力牧场",
+  "description": "一个关于词、梦与沉默的故事。",
+  "language": "zh-hans",
+  "gitbook": ">=3.2.3",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  }
+}

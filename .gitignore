@@ -1,0 +1,9 @@
+# GitBook（旧版本地构建）
+_book/
+node_modules/
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
