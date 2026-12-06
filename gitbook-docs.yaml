@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: 算力牧场
+  structure:
+    - type: space
+      key: space-book
+      title: 算力牧场
+      path: book
+      default: true
+      content:
+        directory: ./
+        language: zh
